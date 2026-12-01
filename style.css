@@ -1,0 +1,1014 @@
+/* ==========================================================================
+   LITTLE BLOOM STUDIO — 3D CREATIVE PORTFOLIO STYLESHEET
+   Pure CSS3 (No JavaScript, No External Frameworks)
+   Color Palette: Cream, Champagne Gold, Warm Beige & Soft Charcoal Black
+   ========================================================================== */
+
+/* 1. CSS CUSTOM PROPERTIES (EDITABLE THEME COLORS & FONTS)
+   ========================================================================== */
+:root {
+  /* Core Palette */
+  --bg-cream: #FFF9F7;
+  --bg-beige: #F9EAE4;
+  --bg-beige-deep: #EFD0C7;
+  --surface-glass: rgba(255, 253, 249, 0.72);
+  --surface-solid: #FFFDF9;
+
+  /* Champagne Gold Accents */
+  --gold-primary: #D77D8F;
+  --gold-dark: #A84F63;
+  --gold-light: #F2BBC5;
+  --gold-glow: rgba(215, 125, 143, 0.24);
+
+  /* Soft Black & Neutral Typography */
+  --ink-black: #1C1B1A;
+  --ink-charcoal: #3A3734;
+  --ink-muted: #6E685F;
+
+  /* Borders & 3D Shadows */
+  --border-light: rgba(215, 125, 143, 0.25);
+  --border-glass: rgba(255, 255, 255, 0.85);
+  --shadow-3d: 0 22px 45px -15px rgba(28, 27, 26, 0.12),
+               0 8px 20px -8px rgba(197, 160, 89, 0.16);
+  --shadow-3d-hover: 0 32px 60px -15px rgba(28, 27, 26, 0.18),
+                     0 12px 28px -8px rgba(197, 160, 89, 0.28);
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Layout */
+  --container-max: 1180px;
+  --radius-lg: 24px;
+  --radius-md: 16px;
+  --radius-sm: 10px;
+  --transition-smooth: all 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 2. RESET & BASE STYLES
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-black);
+  font-family: var(--font-sans);
+  line-height: 1.65;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Subtle luxury background gradient texture */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(230, 210, 168, 0.28) 0%, transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(231, 222, 200, 0.45) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: -2;
+}
+
+.ambient-glow {
+  position: fixed;
+  width: 480px;
+  height: 480px;
+  border-radius: 50%;
+  filter: blur(110px);
+  opacity: 0.35;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.glow-top-right {
+  top: -120px;
+  right: -120px;
+  background: var(--gold-light);
+}
+
+.glow-bottom-left {
+  bottom: -140px;
+  left: -140px;
+  background: var(--bg-beige-deep);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.18;
+  color: var(--ink-black);
+}
+
+p {
+  color: var(--ink-charcoal);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.section-padding {
+  padding: 100px 0;
+}
+
+.bg-tinted {
+  background: linear-gradient(180deg, rgba(242, 236, 225, 0.45) 0%, rgba(242, 236, 225, 0.85) 50%, rgba(242, 236, 225, 0.45) 100%);
+  border-top: 1px solid var(--border-light);
+  border-bottom: 1px solid var(--border-light);
+}
+
+/* 3. TYPOGRAPHY & SECTION HEADERS
+   ========================================================================== */
+.section-label {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  margin-bottom: 12px;
+}
+
+.section-header {
+  max-width: 680px;
+  margin-bottom: 60px;
+}
+
+.section-header.center {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.section-header h2 {
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  margin-bottom: 16px;
+}
+
+.section-header p {
+  font-size: 1.05rem;
+  color: var(--ink-muted);
+}
+
+/* 4. BUTTONS
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: var(--transition-smooth);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #262422 0%, #141312 100%);
+  color: var(--bg-cream);
+  box-shadow: 0 12px 24px -8px rgba(28, 27, 26, 0.35);
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, var(--gold-dark) 0%, var(--gold-primary) 100%);
+  color: #FFFFFF;
+  box-shadow: 0 16px 30px -8px rgba(197, 160, 89, 0.45);
+}
+
+.btn-secondary {
+  background: var(--surface-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: var(--ink-black);
+  border-color: var(--border-light);
+  box-shadow: 0 8px 20px -10px rgba(28, 27, 26, 0.1);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-3px);
+  background: var(--surface-solid);
+  border-color: var(--gold-primary);
+}
+
+.full-btn {
+  width: 100%;
+}
+
+/* 5. GLASSMORPHISM NAVIGATION BAR
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(250, 247, 242, 0.78);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 78px;
+}
+
+.brand-logo {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--ink-black);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-logo span {
+  font-weight: 500;
+  font-style: italic;
+  color: var(--gold-dark);
+}
+
+.brand-logo .logo-mark {
+  font-style: normal;
+  font-size: 1rem;
+  color: var(--gold-primary);
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-menu a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink-charcoal);
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-menu a:not(.nav-cta)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 1.5px;
+  background: var(--gold-primary);
+  transition: width 0.3s ease;
+}
+
+.nav-menu a:not(.nav-cta):hover {
+  color: var(--ink-black);
+}
+
+.nav-menu a:not(.nav-cta):hover::after {
+  width: 100%;
+}
+
+.nav-cta {
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: var(--ink-black);
+  color: var(--bg-cream) !important;
+  font-size: 0.86rem !important;
+  transition: var(--transition-smooth) !important;
+}
+
+.nav-cta:hover {
+  background: var(--gold-dark);
+  transform: translateY(-2px);
+}
+
+/* Mobile Menu Toggle (Pure CSS) */
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 6px;
+}
+
+.nav-toggle-label span {
+  width: 24px;
+  height: 2px;
+  background: var(--ink-black);
+  border-radius: 2px;
+  transition: 0.3s ease;
+}
+
+/* 6. HERO SECTION & 3D FLOATING MOCKUP
+   ========================================================================== */
+.hero-section {
+  padding: 80px 0 110px;
+  position: relative;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.eyebrow-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: var(--surface-glass);
+  border: 1px solid var(--border-light);
+  backdrop-filter: blur(10px);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+  margin-bottom: 24px;
+  box-shadow: 0 8px 20px -10px rgba(197, 160, 89, 0.25);
+}
+
+.eyebrow-badge .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--gold-primary);
+}
+
+.hero-content h1 {
+  font-size: clamp(2.6rem, 4.8vw, 4.1rem);
+  letter-spacing: -0.01em;
+  margin-bottom: 20px;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--ink-muted);
+  max-width: 520px;
+  margin-bottom: 34px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 44px;
+}
+
+.hero-highlights {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-light);
+}
+
+.highlight-item strong {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  color: var(--ink-black);
+}
+
+.highlight-item span {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.hero-highlights .divider {
+  width: 1px;
+  height: 36px;
+  background: var(--border-light);
+}
+
+/* 3D Perspective Mockup Scene */
+.hero-visual {
+  perspective: 1400px;
+}
+
+.scene-3d {
+  position: relative;
+  transform-style: preserve-3d;
+  padding: 20px 10px;
+}
+
+.bloom {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, #fff 0 8%, var(--gold-light) 9% 45%, var(--gold-primary) 46% 62%, #c45f74 63%);
+  color: #fff;
+  font-size: 1.55rem;
+  box-shadow:
+    0 18px 30px rgba(168, 79, 99, 0.25),
+    inset -8px -10px 18px rgba(168, 79, 99, 0.2),
+    inset 8px 8px 16px rgba(255, 255, 255, 0.55);
+  transform: translateZ(55px) rotateX(12deg) rotateZ(-8deg);
+  animation: bloomFloat 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.bloom-one {
+  top: -38px;
+  left: -36px;
+}
+
+.bloom-two {
+  width: 48px;
+  height: 48px;
+  right: -28px;
+  bottom: 18px;
+  font-size: 1rem;
+  transform: translateZ(75px) rotateZ(12deg);
+  animation-delay: 1.4s;
+}
+
+@keyframes bloomFloat {
+  0%, 100% { translate: 0 0; rotate: 0deg; }
+  50% { translate: 0 -12px; rotate: 5deg; }
+}
+
+/* 3D Tilted Laptop / Browser Mockup */
+.mockup-laptop {
+  transform: rotateY(-12deg) rotateX(6deg);
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.scene-3d:hover .mockup-laptop {
+  transform: rotateY(-5deg) rotateX(3deg) translateY(-6px);
+}
+
+.laptop-screen {
+  background: var(--surface-solid);
+  border: 2px solid #2A2826;
+  border-radius: 18px 18px 8px 8px;
+  overflow: hidden;
+  box-shadow:
+    20px 28px 50px rgba(28, 27, 26, 0.2),
+    0 0 0 1px rgba(197, 160, 89, 0.35);
+}
+
+.browser-bar {
+  background: #22201E;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.b-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: rgba(250, 247, 242, 0.25);
+}
+
+.b-dot:first-child {
+  background: var(--gold-primary);
+}
+
+.browser-url {
+  margin-left: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(250, 247, 242, 0.75);
+  font-size: 0.7rem;
+  padding: 3px 14px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+}
+
+.mockup-canvas {
+  padding: 22px;
+  background: linear-gradient(145deg, #FAF7F2 0%, #EFE7D8 100%);
+}
+
+.mock-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 14px;
+  border-bottom: 1px solid rgba(197, 160, 89, 0.25);
+  margin-bottom: 18px;
+}
+
+.mock-brand {
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.mock-links {
+  display: flex;
+  gap: 8px;
+}
+
+.mock-links span {
+  width: 22px;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(28, 27, 26, 0.25);
+}
+
+.mock-hero-box {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.mock-tag {
+  font-size: 0.6rem;
+  letter-spacing: 0.16em;
+  color: var(--gold-dark);
+  font-weight: 600;
+}
+
+.mock-text h3 {
+  font-size: 1.25rem;
+  margin: 6px 0 12px;
+}
+
+.mock-btn {
+  display: inline-block;
+  background: var(--ink-black);
+  color: var(--bg-cream);
+  font-size: 0.65rem;
+  padding: 6px 14px;
+  border-radius: 999px;
+}
+
+.mock-arch-frame {
+  height: 115px;
+  border-radius: 60px 60px 12px 12px;
+  background: linear-gradient(135deg, var(--gold-primary), var(--gold-dark));
+  padding: 6px;
+  box-shadow: 0 12px 24px rgba(158, 123, 54, 0.25);
+}
+
+.mock-arch-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 54px 54px 8px 8px;
+  background: rgba(250, 247, 242, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFF;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+}
+
+.mock-cards-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.mock-mini-card {
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(197, 160, 89, 0.2);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.mini-line {
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(28, 27, 26, 0.16);
+  margin-bottom: 6px;
+}
+
+.mini-line:last-child {
+  margin-bottom: 0;
+}
+
+.w-60 { width: 60%; background: var(--gold-primary); }
+.w-70 { width: 70%; background: var(--gold-primary); }
+.w-85 { width: 85%; }
+.w-90 { width: 90%; }
+
+.laptop-base {
+  height: 14px;
+  background: linear-gradient(180deg, #D5CFC4 0%, #B3AA99 100%);
+  border-radius: 0 0 16px 16px;
+  margin: 0 -16px;
+  position: relative;
+  box-shadow: 0 18px 30px rgba(28, 27, 26, 0.22);
+}
+
+.laptop-notch {
+  width: 68px;
+  height: 5px;
+  background: #8F8778;
+  border-radius: 0 0 6px 6px;
+  margin: 0 auto;
+}
+
+/* Floating Glassmorphic Badges in 3D Space */
+.float-card {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 253, 249, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-glass);
+  box-shadow: var(--shadow-3d);
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+.float-badge-top {
+  top: -10px;
+  right: -12px;
+}
+
+.float-badge-bottom {
+  bottom: -14px;
+  left: -18px;
+  animation-delay: 2.2s;
+}
+
+.badge-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-light), var(--gold-primary));
+  color: #A84F63;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.badge-title {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-black);
+}
+
+.badge-sub {
+  font-size: 0.74rem;
+  color: var(--ink-muted);
+}
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+/* 7. UNIVERSAL 3D CARD COMPONENT & HOVER TRANSFORMS
+   ========================================================================== */
+.card-3d {
+  background: var(--surface-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--border-glass);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-3d);
+  transition: var(--transition-smooth);
+  transform-style: preserve-3d;
+  position: relative;
+}
+
+.card-3d::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(215, 125, 143, 0.35));
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+.card-3d:hover {
+  transform: perspective(1000px) translateY(-10px) rotateX(2deg) rotateY(-2deg);
+  box-shadow: var(--shadow-3d-hover);
+  background: var(--surface-solid);
+}
+
+/* 8. ABOUT ME SECTION
+   ========================================================================== */
+.about-card-3d {
+  background: var(--surface-solid);
+  border: 1px solid var(--border-light);
+  border-radius: 30px;
+  padding: 56px;
+  box-shadow: var(--shadow-3d);
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.portrait-card {
+  background: linear-gradient(145deg, var(--bg-beige) 0%, var(--bg-beige-deep) 100%);
+  border-radius: 180px 180px 24px 24px;
+  padding: 18px;
+  border: 1px solid var(--border-light);
+  box-shadow: inset 0 2px 12px rgba(255, 255, 255, 0.8), var(--shadow-3d);
+  transition: var(--transition-smooth);
+}
+
+.portrait-card:hover {
+  transform: perspective(900px) rotateY(4deg) translateY(-6px);
+}
+
+.portrait-inner {
+  background: linear-gradient(160deg, #242220 0%, #161514 100%);
+  border-radius: 165px 165px 16px 16px;
+  padding: 64px 24px 44px;
+  text-align: center;
+  color: var(--bg-cream);
+  border: 1px solid rgba(197, 160, 89, 0.4);
+}
+
+.monogram {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 4rem;
+  font-style: italic;
+  color: var(--gold-light);
+  line-height: 1;
+  margin-bottom: 16px;
+}
+
+.portrait-caption {
+  color: var(--bg-cream);
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.portrait-tag {
+  display: inline-block;
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-primary);
+}
+
+.about-content h2 {
+  font-size: clamp(1.9rem, 3.2vw, 2.55rem);
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  margin-bottom: 16px;
+  font-size: 1.02rem;
+}
+
+.about-pillars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 28px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-light);
+}
+
+.pillar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.pillar-num {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--gold-dark);
+}
+
+.pillar p {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+/* 9. SERVICES GRID
+   ========================================================================== */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.service-card {
+  padding: 36px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--bg-beige) 0%, var(--gold-light) 100%);
+  color: var(--ink-black);
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  box-shadow: 0 8px 16px -6px rgba(197, 160, 89, 0.35);
+}
+
+.service-card h3 {
+  font-size: 1.45rem;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  font-size: 0.95rem;
+  color: var(--ink-muted);
+  margin-bottom: 24px;
+}
+
+.card-tag {
+  align-self: flex-start;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(197, 160, 89, 0.12);
+}
+
+/* 10. TECHNOLOGY STACK SPLIT
+   ========================================================================== */
+.stack-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+}
+
+.stack-group-box {
+  background: rgba(255, 253, 249, 0.55);
+  border: 1px solid var(--border-light);
+  border-radius: 28px;
+  padding: 36px;
+}
+
+.group-header {
+  margin-bottom: 26px;
+}
+
+.group-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--ink-black);
+  color: var(--bg-cream);
+  margin-bottom: 12px;
+}
+
+.group-badge.gold {
+  background: linear-gradient(135deg, var(--gold-dark), var(--gold-primary));
+  color: #ff8c8c;
+}
+
+.group-header h3 {
+  font-size: 1.65rem;
+  margin-bottom: 6px;
+}
+
+.group-header p {
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
+.stack-items {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.stack-card {
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.stack-symbol {
+  min-width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: var(--ink-black);
+  color: var(--gold-light);
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 20px -8px rgba(28, 27, 26, 0.35);
+}
+
+.stack-info h4 {
+  font-size: 1.25rem;
+  margin-bottom: 4px;
+}
+
+.stack-info p {
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+/* 11. FEATURED PROJECTS (CONCEPT SHOWCASE)
+   ========================================================================== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.project-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-preview {
+  height: 230px;
+  position: relative;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Custom Editorial Placeholder Backgrounds (Replaceable with real images) */
+.preview-jewellery {
+  background: linear-gradient(135deg, #25221F 0%, #3E352B 100%);
+  color: var(--bg-cream);
+}
+
+.preview-fashion {
+  background: linear-gradient(135deg, #E8DEC9 0%, #D4C2A3 100%);
+  color: var(--ink-black);
+}
+
+.preview-business {
+  background: linear-gradient}

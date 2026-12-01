@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- =========================================================
+       EDITABLE: Change your studio or brand title below
+       ========================================================= -->
+  <title>LITTLE BLOOM STUDIO — Freelance Web Design Studio</title>
+
+  <!-- Google Fonts for Luxury Editorial & Clean Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Link to your external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Decorative Ambient Background Glows -->
+  <div class="ambient-glow glow-top-right" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom-left" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       NAVIGATION BAR (Pure CSS Responsive Menu + Glassmorphism)
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <!-- EDITABLE: Replace Brand Name -->
+      <a href="#home" class="brand-logo">
+        <span class="logo-mark">✿</span> LITTLE BLOOM <span>STUDIO</span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle (No JavaScript Required) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle Navigation" />
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#stack">Tech &amp; Tools</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="nav-cta">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. HERO SECTION
+         ========================================================= -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Content Column -->
+        <div class="hero-content">
+          <div class="eyebrow-badge">
+            <span class="dot"></span> Freelance Web Designer &amp; Studio
+          </div>
+
+          <h1>Crafting Digital Experiences That Make Brands Stand Out</h1>
+
+          <p class="hero-subtitle">
+            Modern, elegant and responsive websites for ambitious businesses.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore My Work</a>
+            <a href="#contact" class="btn btn-secondary">Let's Work Together</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>HTML5 &amp; CSS3</strong>
+              <span>Clean Responsive Structure</span>
+            </div>
+            <div class="divider"></div>
+            <div class="highlight-item">
+              <strong>AI-Assisted Workflow</strong>
+              <span>Powered by Google Gemini</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 3D Floating Website Mockup Scene -->
+        <div class="hero-visual">
+          <div class="scene-3d">
+            <div class="bloom bloom-one" aria-hidden="true">✿</div>
+            <div class="bloom bloom-two" aria-hidden="true">✦</div>
+            <!-- Floating Decorative Glass Badge 1 -->
+            <div class="float-card float-badge-top">
+              <span class="badge-icon">✦</span>
+              <div>
+                <p class="badge-title">Luxury UI Aesthetic</p>
+                <p class="badge-sub">Tailored Brand Identity</p>
+              </div>
+            </div>
+
+            <!-- Main 3D Tilted Browser / Laptop Mockup -->
+            <div class="mockup-laptop">
+              <div class="laptop-screen">
+                <div class="browser-bar">
+                  <span class="b-dot"></span>
+                  <span class="b-dot"></span>
+                  <span class="b-dot"></span>
+                  <div class="browser-url">yourbrandstudio.com</div>
+                </div>
+
+                <div class="mockup-canvas">
+                  <div class="mock-nav">
+                    <span class="mock-brand">LITTLE BLOOM</span>
+                    <div class="mock-links">
+                      <span></span><span></span><span></span>
+                    </div>
+                  </div>
+
+                  <div class="mock-hero-box">
+                    <div class="mock-text">
+                      <span class="mock-tag">NEW COLLECTION</span>
+                      <h3>Timeless Elegance,<br />Crafted For You</h3>
+                      <div class="mock-btn">Discover Now</div>
+                    </div>
+                    <div class="mock-arch-frame">
+                      <div class="mock-arch-inner">
+                        <span>3D</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="mock-cards-row">
+                    <div class="mock-mini-card">
+                      <div class="mini-line w-60"></div>
+                      <div class="mini-line w-90"></div>
+                    </div>
+                    <div class="mock-mini-card">
+                      <div class="mini-line w-70"></div>
+                      <div class="mini-line w-85"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="laptop-base">
+                <div class="laptop-notch"></div>
+              </div>
+            </div>
+
+            <!-- Floating Decorative Glass Badge 2 -->
+            <div class="float-card float-badge-bottom">
+              <span class="badge-icon">◈</span>
+              <div>
+                <p class="badge-title">100% Responsive</p>
+                <p class="badge-sub">Desktop • Tablet • Mobile</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT ME SECTION
+         ========================================================= -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="about-card-3d">
+          <div class="about-grid">
+            <div class="about-visual-frame">
+              <!-- EDITABLE: Replace placeholder monogram or insert your own <img> tag here -->
+              <div class="portrait-card">
+                <div class="portrait-inner">
+                  <span class="monogram">LB</span>
+                  <p class="portrait-caption">Freelance Web Designer</p>
+                  <span class="portrait-tag">HTML5 • CSS3 • Gemini AI</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-content">
+              <span class="section-label">About Me</span>
+              <h2>Blending Editorial Design Sensibility with Modern AI-Assisted Web Creation</h2>
+              <!-- EDITABLE: Customize your personal introduction below -->
+              <p>
+                Hello! I am an independent freelance website designer dedicated to helping small businesses, boutiques, and personal brands establish a refined online presence. I focus on clean visual hierarchy, warm luxury aesthetics, and mobile-friendly layouts that leave a lasting impression.
+              </p>
+              <p>
+                I build visually appealing, structured websites using <strong>HTML5 and CSS3</strong>, supported by <strong>AI-assisted development with Google Gemini</strong> for coding assistance, layout refinement, and creative design ideation. By combining human design direction with modern AI tools, I deliver thoughtful, polished websites efficiently and transparently.
+              </p>
+
+              <div class="about-pillars">
+                <div class="pillar">
+                  <span class="pillar-num">01</span>
+                  <p>Transparent, honest workflow</p>
+                </div>
+                <div class="pillar">
+                  <span class="pillar-num">02</span>
+                  <p>Detail-oriented visual styling</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SERVICES SECTION
+         ========================================================= -->
+    <section id="services" class="section-padding">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">Services</span>
+          <h2>Bespoke Web Design Solutions</h2>
+          <p>Thoughtfully structured websites tailored to elevate your brand identity and connect with your audience.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="card-3d service-card">
+            <div class="card-icon">01</div>
+            <h3>Business Website Design</h3>
+            <p>
+              Multi-section professional websites designed to present your brand story, services, and contact details with clarity and elegance.
+            </p>
+            <span class="card-tag">Brand Presence</span>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="card-3d service-card">
+            <div class="card-icon">02</div>
+            <h3>Landing Page Design</h3>
+            <p>
+              Focused, high-impact single-page layouts crafted for product launches, special campaigns, or service promotions.
+            </p>
+            <span class="card-tag">Focused Layout</span>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="card-3d service-card">
+            <div class="card-icon">03</div>
+            <h3>Portfolio Website Design</h3>
+            <p>
+              Curated visual showcases for creatives, photographers, studios, and freelancers who want their work to shine.
+            </p>
+            <span class="card-tag">Visual Showcase</span>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="card-3d service-card">
+            <div class="card-icon">04</div>
+            <h3>Responsive Website Design</h3>
+            <p>
+              Fluid, adaptable layouts styled with modern CSS so your website looks balanced across desktop, tablet, and mobile screens.
+            </p>
+            <span class="card-tag">All Devices</span>
+          </article>
+
+          <!-- Service 5 -->
+          <article class="card-3d service-card">
+            <div class="card-icon">05</div>
+            <h3>Website Redesign</h3>
+            <p>
+              Refreshing outdated pages with refined typography, cohesive color palettes, and modern visual polish.
+            </p>
+            <span class="card-tag">Modern Refresh</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. MY TECHNOLOGY STACK (Clearly Separated)
+         ========================================================= -->
+    <section id="stack" class="section-padding bg-tinted">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">My Technology Stack</span>
+          <h2>Core Technologies &amp; Workflow Tools</h2>
+          <p>A clear, honest overview of the coding languages I use and the tools that support my design and development workflow.</p>
+        </div>
+
+        <div class="stack-split-grid">
+          <!-- Category A: Coding Technologies -->
+          <div class="stack-group-box">
+            <div class="group-header">
+              <span class="group-badge">Core Languages</span>
+              <h3>Coding Technologies</h3>
+              <p>Foundational web standards used to structure and style every page.</p>
+            </div>
+
+            <div class="stack-items">
+              <div class="card-3d stack-card">
+                <div class="stack-symbol">HTML5</div>
+                <div class="stack-info">
+                  <h4>HTML5</h4>
+                  <p>Semantic, clean, and accessible page structure for modern browsers.</p>
+                </div>
+              </div>
+
+              <div class="card-3d stack-card">
+                <div class="stack-symbol">CSS3</div>
+                <div class="stack-info">
+                  <h4>CSS3</h4>
+                  <p>Custom layouts, responsive grids, glassmorphism, 3D transforms, and smooth animations.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category B: Development & AI Tools -->
+          <div class="stack-group-box">
+            <div class="group-header">
+              <span class="group-badge gold">Workflow &amp; Assistance</span>
+              <h3>Development &amp; AI Tools</h3>
+              <p>Platforms used for AI-assisted coding, design ideation, and version control.</p>
+            </div>
+
+            <div class="stack-items">
+              <div class="card-3d stack-card">
+                <div class="stack-symbol">AI</div>
+                <div class="stack-info">
+                  <h4>Google Gemini AI</h4>
+                  <p>Used transparently for AI-assisted website creation, HTML/CSS coding assistance, and layout ideas.</p>
+                </div>
+              </div>
+
+              <div class="card-3d stack-card">
+                <div class="stack-symbol">GH</div>
+                <div class="stack-info">
+                  <h4>GitHub</h4>
+                  <p>Used for organized code hosting, repository management, and tracking project revisions.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. FEATURED PROJECTS (Clearly Marked as Concept / Demo)
+         ========================================================= -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">Featured Projects</span>
+          <h2>Selected Design Concepts</h2>
+          <p>
+            Below are self-initiated concept and demo projects created to showcase my visual direction and layout style.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- =====================================================
+               PROJECT 1: Jewellery Brand Website Concept
+               EDITABLE: Replace placeholder visual with <img>, update title, description, and href link
+               ===================================================== -->
+          <article class="card-3d project-card">
+            <div class="project-preview preview-jewellery">
+              <span class="concept-pill">Concept Project</span>
+              <!-- Placeholder Visual Artwork (Replace with <img src="your-image.jpg" alt="..."> when ready) -->
+              <div class="preview-art">
+                <div class="art-ring"></div>
+                <span class="art-title">AURÉLIA FINE JEWELS</span>
+                <span class="art-sub">Luxury E-Commerce Concept</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span>HTML5 • CSS3 • Gemini AI</span>
+                <span class="status-demo">Demo Showcase</span>
+              </div>
+              <h3>Jewellery Brand Website Concept</h3>
+              <p>
+                An editorial, champagne-and-ivory showcase concept designed for a fine jewellery label, highlighting collections and brand storytelling.
+              </p>
+              <!-- EDITABLE: Replace # with your GitHub or live demo link -->
+              <a href="https://pooz-dev.github.io/jwellery-website/" class="project-link" target="_blank" rel="noopener">
+                View Concept Preview <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               PROJECT 2: Bakery Website
+               EDITABLE: Replace placeholder visual with <img>, update title, description, and href link
+               ===================================================== -->
+          <article class="card-3d project-card">
+            <div class="project-preview preview-fashion">
+              <span class="concept-pill">Demo Project</span>
+              <!-- Placeholder Visual Artwork (Replace with <img src="your-image.jpg" alt="..."> when ready) -->
+              <div class="preview-art">
+                <div class="art-arch"></div>
+                <span class="art-title">Le Creme & Petals</span>
+                <span class="art-sub">Editorial Bakery Concept</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span>HTML5 • CSS3 • Gemini AI</span>
+                <span class="status-demo">Demo Showcase</span>
+              </div>
+              <h3>Bakery business</h3>
+              <p>A warm, elegant bakery website designed for a local bakery, featuring delicious baked goods, freshly made treats, and an inviting layout with responsive product cards.
+                </p>
+              <!-- EDITABLE: Replace # with your GitHub or live demo link -->
+              <a href="https://pooz-dev.github.io/bakery-business-website/" class="project-link" target="_blank" rel="noopener">
+                View Concept Preview <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- =====================================================
+               PROJECT 3: Business Landing Page
+               EDITABLE: Replace placeholder visual with <img>, update title, description, and href link
+               ===================================================== -->
+          <article class="card-3d project-card">
+            <div class="project-preview preview-business">
+              <span class="concept-pill">Concept Project</span>
+              <!-- Placeholder Visual Artwork (Replace with <img src="your-image.jpg" alt="..."> when ready) -->
+              <div class="preview-art">
+                <div class="art-grid-box"></div>
+                <span class="art-title">VERDANT STUDIO</span>
+                <span class="art-sub">Modern Brand Landing Page</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-meta">
+                <span>HTML5 • CSS3 • Gemini AI</span>
+                <span class="status-demo">Demo Showcase</span>
+              </div>
+              <h3>Business Landing Page</h3>
+              <p>
+                A clean, structured single-page business concept built to present core services, brand values, and clear call-to-action sections.
+              </p>
+              <!-- EDITABLE: Replace # with your GitHub or live demo link -->
+              <a href="https://pooz-dev.github.io/brand-landing-page-website/" class="project-link" target="_blank" rel="noopener">
+                View Concept Preview <span>↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. MY WORK PROCESS
+         ========================================================= -->
+    <section id="process" class="section-padding bg-tinted">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-label">My Work Process</span>
+          <h2>From Initial Vision to Final Launch</h2>
+          <p>A clear, collaborative five-step workflow designed to keep your project organized and
