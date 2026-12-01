@@ -1012,3 +1012,317 @@ a {
 
 .preview-business {
   background: linear-gradient}
+/* =========================================
+   MOBILE RESPONSIVE FIX
+   LITTLE BLOOM STUDIO
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.container {
+  width: min(90%, 1180px);
+  margin-inline: auto;
+}
+
+.hero-grid > *,
+.about-grid > *,
+.services-grid > *,
+.stack-split-grid > *,
+.projects-grid > * {
+  min-width: 0;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+/* TABLET */
+@media (max-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .about-card-3d {
+    padding: 35px;
+  }
+
+  .about-grid {
+    gap: 28px;
+  }
+
+  .services-grid,
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stack-split-grid {
+    gap: 22px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  /* NAVIGATION */
+  .nav-container {
+    min-height: 72px;
+    height: auto;
+    flex-wrap: wrap;
+    padding: 12px 0;
+  }
+
+  .brand-logo {
+    font-size: 1.2rem;
+    gap: 5px;
+    max-width: 80%;
+  }
+
+  .nav-toggle-label {
+    display: flex;
+    margin-left: auto;
+  }
+
+  .nav-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 22px 20px;
+    background: #FFF9F7;
+    border-bottom: 1px solid var(--border-light);
+    box-shadow: var(--shadow-3d);
+  }
+
+  .nav-toggle:checked ~ .nav-menu {
+    display: flex;
+  }
+
+  .nav-menu a {
+    display: block;
+    padding: 12px 8px;
+  }
+
+  .nav-menu .nav-cta {
+    text-align: center;
+    margin-top: 8px;
+  }
+
+  /* HERO */
+  .hero-section {
+    padding: 55px 0 65px;
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 45px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(2.35rem, 10vw, 3.5rem);
+    line-height: 1.12;
+    overflow-wrap: break-word;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-highlights {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .hero-visual {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .scene-3d {
+    width: 100%;
+    padding: 25px 10px;
+  }
+
+  .mockup-laptop {
+    transform: none;
+    width: 100%;
+  }
+
+  .float-card {
+    display: none;
+  }
+
+  .bloom-one {
+    left: 0;
+  }
+
+  .bloom-two {
+    right: 0;
+  }
+
+  /* ABOUT */
+  .about-card-3d {
+    padding: 25px 18px;
+    border-radius: 22px;
+  }
+
+  .about-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .about-visual-frame {
+    width: min(100%, 260px);
+    margin: 0 auto;
+  }
+
+  .portrait-inner {
+    padding: 55px 18px 35px;
+  }
+
+  .about-content h2 {
+    font-size: 2rem;
+    overflow-wrap: break-word;
+  }
+
+  .about-pillars {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  /* SERVICES */
+  .services-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .service-card {
+    padding: 28px 24px;
+  }
+
+  /* TECHNOLOGY */
+  .stack-split-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .stack-group-box {
+    padding: 24px 18px;
+  }
+
+  .stack-card {
+    padding: 18px 14px;
+    gap: 12px;
+  }
+
+  .stack-info {
+    min-width: 0;
+  }
+
+  /* PROJECTS */
+  .projects-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+
+  .project-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .project-preview {
+    height: 220px;
+  }
+
+  .project-body {
+    padding: 22px;
+  }
+
+  .project-meta {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .project-body h3,
+  .project-body p {
+    overflow-wrap: break-word;
+  }
+
+  /* SECTION HEADINGS */
+  .section-header {
+    margin-bottom: 35px;
+  }
+
+  .section-header h2 {
+    font-size: clamp(2rem, 8vw, 2.7rem);
+  }
+
+  .section-header p {
+    font-size: 0.95rem;
+  }
+}
+
+/* SMALL PHONES */
+@media (max-width: 380px) {
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .brand-logo {
+    font-size: 1.05rem;
+  }
+
+  .hero-content h1 {
+    font-size: 2.25rem;
+  }
+
+  .about-card-3d {
+    padding: 20px 14px;
+  }
+
+  .service-card,
+  .project-body {
+    padding: 20px 16px;
+  }
+
+  .stack-group-box {
+    padding: 20px 14px;
+  }
+}
